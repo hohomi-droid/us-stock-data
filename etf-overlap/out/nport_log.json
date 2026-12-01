@@ -1,5 +1,5 @@
 {
- "run": "2026-11-28T12:52:50+09:00",
+ "run": "2026-12-01T19:41:32+09:00",
  "days": 66,
  "etfs": {
   "CGDV": {
@@ -55,10 +55,12 @@
   "JGRO": {
    "type": "jpm",
    "strategy": null,
-   "saved": [],
+   "saved": [
+    "2026-09-30"
+   ],
    "errors": [],
    "probe": [],
-   "nport": 0
+   "nport": 1
   },
   "BLCR": {
    "type": "ishares",
@@ -96,10 +98,12 @@
   "JAVA": {
    "type": "jpm",
    "strategy": null,
-   "saved": [],
+   "saved": [
+    "2026-09-30"
+   ],
    "errors": [],
    "probe": [],
-   "nport": 0
+   "nport": 1
   },
   "SEQ": {
    "type": "sequoia",
@@ -162,10 +166,12 @@
   "EAGL": {
    "type": "eagle",
    "strategy": null,
-   "saved": [],
+   "saved": [
+    "2026-09-30"
+   ],
    "errors": [],
    "probe": [],
-   "nport": 0
+   "nport": 1
   },
   "AKRE": {
    "type": "filepoint",
@@ -188,10 +194,12 @@
   "JTEK": {
    "type": "jpm",
    "strategy": null,
-   "saved": [],
+   "saved": [
+    "2026-09-30"
+   ],
    "errors": [],
    "probe": [],
-   "nport": 0
+   "nport": 1
   },
   "JIVE": {
    "type": "jpm",
@@ -367,10 +375,12 @@
   "JPEF": {
    "type": "jpm",
    "strategy": null,
-   "saved": [],
+   "saved": [
+    "2026-09-30"
+   ],
    "errors": [],
    "probe": [],
-   "nport": 0
+   "nport": 1
   },
   "IDEQ": {
    "type": "nport",
