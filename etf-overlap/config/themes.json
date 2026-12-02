@@ -1865,5 +1865,12 @@
   "desc": "American Water Works Company, Inc., through its subsidiaries, provides water and wastewater services in the United States.",
   "auto": true,
   "v": 2
+ },
+ "1560.TW": {
+  "name": "KINIK CO",
+  "theme": "Tools & Accessories",
+  "desc": "Kinik Company produces and sells various abrasives, cutting tools, and reclaimed wafers in Taiwan and internationally.",
+  "auto": true,
+  "v": 2
  }
 }
