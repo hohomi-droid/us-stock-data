@@ -1858,5 +1858,12 @@
   "desc": "Kinsus Interconnect Technology Corp., together with its subsidiaries, engages in the manufacture and sale of electronic products in Taiwan and internationally.",
   "auto": true,
   "v": 2
+ },
+ "AWK": {
+  "name": "American Water Works Company, I",
+  "theme": "Utilities - Regulated Water",
+  "desc": "American Water Works Company, Inc., through its subsidiaries, provides water and wastewater services in the United States.",
+  "auto": true,
+  "v": 2
  }
 }
