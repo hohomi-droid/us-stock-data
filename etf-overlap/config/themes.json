@@ -1879,5 +1879,26 @@
   "desc": "Compeq Manufacturing Co., Ltd., together with its subsidiaries, manufactures and sells printed circuit boards for computers in Taiwan, the United States, rest…",
   "auto": true,
   "v": 2
+ },
+ "FTAI": {
+  "name": "FTAI Aviation Ltd.",
+  "theme": "방산·항공우주",
+  "desc": "FTAI Aviation Ltd. owns, acquires, and sells aviation equipment for the transportation of goods and people worldwide.",
+  "auto": true,
+  "v": 2
+ },
+ "IMB.L": {
+  "name": "IMPERIAL BRANDS PLC ORD 10P",
+  "theme": "담배",
+  "desc": "Imperial Brands PLC, together with its subsidiaries, manufactures, imports, markets, and sells tobacco and tobacco-related products in Europe, the Americas,…",
+  "auto": true,
+  "v": 2
+ },
+ "2697775D": {
+  "name": "Brookfield Corp Ltd Cl A Common Stock",
+  "theme": "",
+  "desc": "",
+  "auto": true,
+  "v": 2
  }
 }
