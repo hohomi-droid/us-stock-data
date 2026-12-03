@@ -1872,5 +1872,12 @@
   "desc": "Kinik Company produces and sells various abrasives, cutting tools, and reclaimed wafers in Taiwan and internationally.",
   "auto": true,
   "v": 2
+ },
+ "2313.TW": {
+  "name": "COMPEQ MANUFACTURING",
+  "theme": "전자부품",
+  "desc": "Compeq Manufacturing Co., Ltd., together with its subsidiaries, manufactures and sells printed circuit boards for computers in Taiwan, the United States, rest…",
+  "auto": true,
+  "v": 2
  }
 }
