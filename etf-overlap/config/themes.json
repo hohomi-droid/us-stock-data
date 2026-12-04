@@ -356,7 +356,8 @@
   "name": "Progressive Corporation (The)",
   "theme": "Insurance - Property & Casualty",
   "desc": "The Progressive Corporation operates as an insurance company in the United States.",
-  "auto": true
+  "auto": true,
+  "v": 2
  },
  "LIN": {
   "name": "Linde",
@@ -483,7 +484,8 @@
   "name": "Brookfield Corporation",
   "theme": "자산운용",
   "desc": "Brookfield Corporation is a multi-asset manager focused on real estate, credit, renewable power and transition, infrastructure, venture capital, and private…",
-  "auto": true
+  "auto": true,
+  "v": 2
  },
  "MRK": {
   "name": "Merck & Company, Inc.",
