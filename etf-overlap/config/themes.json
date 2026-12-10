@@ -1902,5 +1902,12 @@
   "desc": "",
   "auto": true,
   "v": 2
+ },
+ "BSP": {
+  "name": "Bending Spoons S.p.A.",
+  "theme": "응용 SW",
+  "desc": "Bending Spoons S.p.A., through its subsidiaries, acquires and transforms digital businesses in the United States, the United Kingdom, Germany, Poland, Canada,…",
+  "auto": true,
+  "v": 2
  }
 }
