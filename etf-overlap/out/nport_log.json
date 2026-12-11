@@ -1,5 +1,5 @@
 {
- "run": "2026-12-10T19:20:48+09:00",
+ "run": "2026-12-11T20:32:22+09:00",
  "days": 66,
  "etfs": {
   "CGDV": {
@@ -56,9 +56,10 @@
    "type": "jpm",
    "strategy": null,
    "saved": [],
-   "errors": [],
-   "probe": [],
-   "nport": 0
+   "errors": [
+    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22JPMorgan+Active+Growth+ETF%22&forms=NPORT-P"
+   ],
+   "probe": []
   },
   "BLCR": {
    "type": "ishares",
