@@ -1930,5 +1930,26 @@
   "desc": "Lynas Rare Earths Limited, together with its subsidiaries, engages in the exploration, development, mining, extraction, and processing of rare earth minerals…",
   "auto": true,
   "v": 2
+ },
+ "AA": {
+  "name": "Alcoa Corporation",
+  "theme": "Aluminum",
+  "desc": "Alcoa Corporation, together with its subsidiaries, engages in the bauxite mining, alumina refining, aluminum production, and energy generation business in…",
+  "auto": true,
+  "v": 2
+ },
+ "RVMD": {
+  "name": "Revolution Medicines, Inc.",
+  "theme": "바이오",
+  "desc": "Revolution Medicines, Inc., a clinical-stage precision oncology company, develops novel targeted therapies for RAS-addicted cancers.",
+  "auto": true,
+  "v": 2
+ },
+ "CIEN": {
+  "name": "Ciena Corporation",
+  "theme": "통신장비·네트워크",
+  "desc": "Ciena Corporation, a network technology company, provides hardware, software, and services for various network operators in the Americas, Europe, the Middle…",
+  "auto": true,
+  "v": 2
  }
 }
