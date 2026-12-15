@@ -1909,5 +1909,26 @@
   "desc": "Bending Spoons S.p.A., through its subsidiaries, acquires and transforms digital businesses in the United States, the United Kingdom, Germany, Poland, Canada,…",
   "auto": true,
   "v": 2
+ },
+ "LSCC": {
+  "name": "Lattice Semiconductor Corporati",
+  "theme": "반도체",
+  "desc": "Lattice Semiconductor Corporation, together with its subsidiaries, develops and sells semiconductor, silicon-based and silicon-enabling, evaluation boards,…",
+  "auto": true,
+  "v": 2
+ },
+ "LEN": {
+  "name": "Lennar Corporation",
+  "theme": "Residential Construction",
+  "desc": "Lennar Corporation, together with its subsidiaries, operates as a homebuilder primarily under the Lennar brand in the United States.",
+  "auto": true,
+  "v": 2
+ },
+ "LYC.AX": {
+  "name": "LYNAS FPO [LYC]",
+  "theme": "Other Industrial Metals & Mining",
+  "desc": "Lynas Rare Earths Limited, together with its subsidiaries, engages in the exploration, development, mining, extraction, and processing of rare earth minerals…",
+  "auto": true,
+  "v": 2
  }
 }
