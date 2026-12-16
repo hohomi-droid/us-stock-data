@@ -1951,5 +1951,12 @@
   "desc": "Ciena Corporation, a network technology company, provides hardware, software, and services for various network operators in the Americas, Europe, the Middle…",
   "auto": true,
   "v": 2
+ },
+ "3661.TW": {
+  "name": "ALCHIP TECHNOLOGIES LIMITD",
+  "theme": "반도체",
+  "desc": "Alchip Technologies, Limited, together with its subsidiaries, engages in the research, design, development, and manufacturing of application specific…",
+  "auto": true,
+  "v": 2
  }
 }
