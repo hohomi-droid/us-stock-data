@@ -1958,5 +1958,12 @@
   "desc": "Alchip Technologies, Limited, together with its subsidiaries, engages in the research, design, development, and manufacturing of application specific…",
   "auto": true,
   "v": 2
+ },
+ "ABSI": {
+  "name": "Absci Corporation",
+  "theme": "바이오",
+  "desc": "Absci Corporation, a clinical-stage biopharmaceutical company, develops various antibody therapeutics in the United States.",
+  "auto": true,
+  "v": 2
  }
 }
