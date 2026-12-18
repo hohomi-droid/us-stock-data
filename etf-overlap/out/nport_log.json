@@ -1,5 +1,5 @@
 {
- "run": "2026-12-17T11:14:41+09:00",
+ "run": "2026-12-18T10:24:59+09:00",
  "days": 66,
  "etfs": {
   "CGDV": {
@@ -40,10 +40,9 @@
    "type": "capital_group",
    "strategy": null,
    "saved": [],
-   "errors": [
-    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22Capital+Group+Core+Equity+ETF%22&forms=NPORT-P"
-   ],
-   "probe": []
+   "errors": [],
+   "probe": [],
+   "nport": 0
   },
   "CGGO": {
    "type": "capital_group",
@@ -57,10 +56,9 @@
    "type": "jpm",
    "strategy": null,
    "saved": [],
-   "errors": [
-    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22JPMorgan+Active+Growth+ETF%22&forms=NPORT-P"
-   ],
-   "probe": []
+   "errors": [],
+   "probe": [],
+   "nport": 0
   },
   "BLCR": {
    "type": "ishares",
@@ -370,10 +368,9 @@
    "type": "jpm",
    "strategy": null,
    "saved": [],
-   "errors": [
-    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22JPMorgan+Equity+Focus+ETF%22&forms=NPORT-P"
-   ],
-   "probe": []
+   "errors": [],
+   "probe": [],
+   "nport": 0
   },
   "IDEQ": {
    "type": "nport",
