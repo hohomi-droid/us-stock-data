@@ -1979,5 +1979,19 @@
   "desc": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada,…",
   "auto": true,
   "v": 2
+ },
+ "TTMI": {
+  "name": "TTM Technologies, Inc.",
+  "theme": "전자부품",
+  "desc": "TTM Technologies, Inc. manufactures and sells mission systems, radio frequency (RF) components, RF microwave/microelectronic assemblies, and printed circuit…",
+  "auto": true,
+  "v": 2
+ },
+ "3044.TW": {
+  "name": "TRIPOD TECHNOLOGY CORP",
+  "theme": "전자부품",
+  "desc": "Tripod Technology Corporation processes, manufactures, and sells printed circuit boards and other related components in Taiwan, China, Vietnam, Thailand,…",
+  "auto": true,
+  "v": 2
  }
 }
