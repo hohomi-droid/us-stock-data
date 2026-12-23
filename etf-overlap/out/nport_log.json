@@ -1,5 +1,5 @@
 {
- "run": "2026-12-22T12:16:07+09:00",
+ "run": "2026-12-23T11:07:35+09:00",
  "days": 66,
  "etfs": {
   "CGDV": {
@@ -113,9 +113,10 @@
    "type": "capital_group",
    "strategy": null,
    "saved": [],
-   "errors": [],
-   "probe": [],
-   "nport": 0
+   "errors": [
+    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22Capital+Group+International+Focus+Equity+ETF%22&forms=N"
+   ],
+   "probe": []
   },
   "JGLO": {
    "type": "jpm",
@@ -129,9 +130,10 @@
    "type": "ark",
    "strategy": null,
    "saved": [],
-   "errors": [],
-   "probe": [],
-   "nport": 0
+   "errors": [
+    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22ARK+Innovation+ETF%22&forms=NPORT-P"
+   ],
+   "probe": []
   },
   "CNEQ": {
    "type": "nport",
@@ -197,9 +199,10 @@
    "type": "jpm",
    "strategy": null,
    "saved": [],
-   "errors": [],
-   "probe": [],
-   "nport": 0
+   "errors": [
+    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22JPMorgan+International+Value+ETF%22&forms=NPORT-P"
+   ],
+   "probe": []
   },
   "00403A": {
    "type": "ezmoney",
@@ -238,9 +241,10 @@
    "type": "capital_group",
    "strategy": null,
    "saved": [],
-   "errors": [],
-   "probe": [],
-   "nport": 0
+   "errors": [
+    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22Capital+Group+Global+Equity+ETF%22&forms=NPORT-P"
+   ],
+   "probe": []
   },
   "CGNG": {
    "type": "capital_group",
@@ -331,9 +335,10 @@
    "type": "capital_group",
    "strategy": null,
    "saved": [],
-   "errors": [],
-   "probe": [],
-   "nport": 0
+   "errors": [
+    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22Capital+Group+Conservative+Equity+ETF%22&forms=NPORT-P"
+   ],
+   "probe": []
   },
   "EMOP": {
    "type": "nport",
