@@ -2014,5 +2014,26 @@
   "desc": "BASF SE operates as a chemical company worldwide. It operates through six segments: Chemicals, Materials, Industrial Solutions, Surface Technologies,…",
   "auto": true,
   "v": 2
+ },
+ "ORKA": {
+  "name": "Oruka Therapeutics, Inc.",
+  "theme": "바이오",
+  "desc": "Oruka Therapeutics, Inc., a clinical-stage biopharmaceutical company, focuses on developing novel monoclonal antibody therapeutics for psoriasis (PsO), and…",
+  "auto": true,
+  "v": 2
+ },
+ "PG": {
+  "name": "Procter & Gamble Company (The)",
+  "theme": "생활용품",
+  "desc": "The Procter & Gamble Company provides branded consumer packaged goods worldwide.",
+  "auto": true,
+  "v": 2
+ },
+ "BKR": {
+  "name": "Baker Hughes Company",
+  "theme": "Oil & Gas Equipment & Services",
+  "desc": "Baker Hughes Company provides a portfolio of technologies and services to energy and industrial value chain.",
+  "auto": true,
+  "v": 2
  }
 }
