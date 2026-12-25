@@ -4,7 +4,7 @@
   "CGDV:60:2026-12-23",
   "CGGR:100:2026-12-23",
   "PVAL:44:2026-08-31",
-  "BAI:55:2026-12-22",
+  "BAI:55:2026-12-23",
   "CGUS:69:2026-12-23",
   "CGGO:100:2026-12-23",
   "JGRO:136:2026-12-23",
@@ -20,7 +20,7 @@
   "CGDG:101:2026-12-23",
   "QLTY:44:2026-12-24",
   "EAGL:30:2026-12-23",
-  "AKRE:20:2026-12-23",
+  "AKRE:20:2026-12-25",
   "TSPA:214:2026-09-30",
   "JTEK:68:2026-12-23",
   "JIVE:341:2026-12-23",
@@ -35,7 +35,6 @@
   "CGIC:195:2026-12-23",
   "CGIE:72:2026-12-23",
   "TCHP:55:2026-09-30",
-  "00991A:50:2026-12-24",
   "ARKG:34:2026-12-23",
   "CGCV:73:2026-12-23",
   "EMOP:30:2026-09-30",
@@ -56,6 +55,7 @@
  "fail": {
   "FBCG": "ValueError: N-PORT 없음",
   "NUGO": "ValueError: N-PORT 없음",
-  "BGIG": "ValueError: 날짜형 파일 없음: 보유 표 헤더를 찾지 못함"
+  "BGIG": "ValueError: 날짜형 파일 없음: 보유 표 헤더를 찾지 못함",
+  "00991A": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  }
 }
