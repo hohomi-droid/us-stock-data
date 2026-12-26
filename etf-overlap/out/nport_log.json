@@ -1,5 +1,5 @@
 {
- "run": "2026-12-25T11:25:11+09:00",
+ "run": "2026-12-26T11:13:22+09:00",
  "days": 66,
  "etfs": {
   "CGDV": {
@@ -40,10 +40,9 @@
    "type": "capital_group",
    "strategy": null,
    "saved": [],
-   "errors": [
-    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22Capital+Group+Core+Equity+ETF%22&forms=NPORT-P"
-   ],
-   "probe": []
+   "errors": [],
+   "probe": [],
+   "nport": 0
   },
   "CGGO": {
    "type": "capital_group",
@@ -324,10 +323,9 @@
    "type": "ark",
    "strategy": null,
    "saved": [],
-   "errors": [
-    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22ARK+Genomic+Revolution+ETF%22&forms=NPORT-P"
-   ],
-   "probe": []
+   "errors": [],
+   "probe": [],
+   "nport": 0
   },
   "CGCV": {
    "type": "capital_group",

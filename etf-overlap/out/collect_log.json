@@ -21,7 +21,7 @@
   "QLTY:44:2026-12-24",
   "EAGL:30:2026-12-23",
   "AKRE:20:2026-12-25",
-  "TSPA:213:2026-09-30",
+  "TSPA:212:2026-09-30",
   "JTEK:68:2026-12-24",
   "JIVE:341:2026-12-24",
   "00403A:50:2026-12-24",
@@ -56,6 +56,6 @@
  "fail": {
   "FBCG": "ValueError: N-PORT 없음",
   "NUGO": "ValueError: N-PORT 없음",
-  "BGIG": "ValueError: 날짜형 파일 없음: 보유 표 헤더를 찾지 못함"
+  "BGIG": "ValueError: 날짜형 파일 없음: 404 Client Error: Not Found for url: https://www.bahl-gaynor.com/wp-content/uploads/etf_holdings_csv/BGIG_holdings_2026-12-18.csv"
  }
 }
