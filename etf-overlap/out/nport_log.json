@@ -1,5 +1,5 @@
 {
- "run": "2026-12-26T11:13:22+09:00",
+ "run": "2026-12-29T13:13:37+09:00",
  "days": 66,
  "etfs": {
   "CGDV": {
@@ -31,10 +31,12 @@
   "BAI": {
    "type": "ishares",
    "strategy": null,
-   "saved": [],
+   "saved": [
+    "2026-10-31"
+   ],
    "errors": [],
    "probe": [],
-   "nport": 0
+   "nport": 1
   },
   "CGUS": {
    "type": "capital_group",
@@ -63,10 +65,12 @@
   "BLCR": {
    "type": "ishares",
    "strategy": null,
-   "saved": [],
+   "saved": [
+    "2026-10-31"
+   ],
    "errors": [],
    "probe": [],
-   "nport": 0
+   "nport": 1
   },
   "00981A": {
    "type": "ezmoney",
