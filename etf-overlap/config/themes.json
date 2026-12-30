@@ -2035,5 +2035,19 @@
   "desc": "Baker Hughes Company provides a portfolio of technologies and services to energy and industrial value chain.",
   "auto": true,
   "v": 2
+ },
+ "3529.TW": {
+  "name": "Ememory Technology Inc Common Stock Twd10.0",
+  "theme": "",
+  "desc": "",
+  "auto": true,
+  "v": 2
+ },
+ "VRSK": {
+  "name": "Verisk Analytics, Inc.",
+  "theme": "Consulting Services",
+  "desc": "Verisk Analytics, Inc. engages in the provision of data analytics and technology solutions to the insurance industry in the United States and internationally.",
+  "auto": true,
+  "v": 2
  }
 }
