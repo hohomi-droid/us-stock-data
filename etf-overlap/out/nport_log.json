@@ -1,5 +1,5 @@
 {
- "run": "2026-12-29T13:13:37+09:00",
+ "run": "2026-12-30T11:37:26+09:00",
  "days": 66,
  "etfs": {
   "CGDV": {
@@ -31,12 +31,10 @@
   "BAI": {
    "type": "ishares",
    "strategy": null,
-   "saved": [
-    "2026-10-31"
-   ],
+   "saved": [],
    "errors": [],
    "probe": [],
-   "nport": 1
+   "nport": 0
   },
   "CGUS": {
    "type": "capital_group",
@@ -65,12 +63,10 @@
   "BLCR": {
    "type": "ishares",
    "strategy": null,
-   "saved": [
-    "2026-10-31"
-   ],
+   "saved": [],
    "errors": [],
    "probe": [],
-   "nport": 1
+   "nport": 0
   },
   "00981A": {
    "type": "ezmoney",
@@ -158,10 +154,12 @@
   "QLTY": {
    "type": "gmo",
    "strategy": null,
-   "saved": [],
+   "saved": [
+    "2026-10-31"
+   ],
    "errors": [],
    "probe": [],
-   "nport": 0
+   "nport": 1
   },
   "EAGL": {
    "type": "eagle",
@@ -174,10 +172,12 @@
   "AKRE": {
    "type": "filepoint",
    "strategy": null,
-   "saved": [],
+   "saved": [
+    "2026-10-31"
+   ],
    "errors": [],
    "probe": [],
-   "nport": 0
+   "nport": 1
   },
   "TSPA": {
    "type": "trowe_pdf",
@@ -326,10 +326,12 @@
   "ARKG": {
    "type": "ark",
    "strategy": null,
-   "saved": [],
+   "saved": [
+    "2026-10-31"
+   ],
    "errors": [],
    "probe": [],
-   "nport": 0
+   "nport": 1
   },
   "CGCV": {
    "type": "capital_group",
