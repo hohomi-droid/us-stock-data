@@ -3,7 +3,6 @@
  "ok": [
   "CGDV:60:2026-12-29",
   "CGGR:100:2026-12-29",
-  "PVAL:44:2026-08-31",
   "BAI:55:2026-12-29",
   "CGUS:69:2026-12-29",
   "CGGO:100:2026-12-29",
@@ -20,7 +19,7 @@
   "CGDG:101:2026-12-29",
   "QLTY:44:2026-12-30",
   "EAGL:30:2026-12-29",
-  "AKRE:20:2026-12-29",
+  "AKRE:20:2026-12-30",
   "TSPA:212:2026-09-30",
   "JTEK:68:2026-12-29",
   "JIVE:341:2026-12-29",
@@ -40,7 +39,6 @@
   "ARKG:34:2026-12-29",
   "CGCV:73:2026-12-29",
   "EMOP:30:2026-09-30",
-  "ALAI:65:2026-09-30",
   "WCMI:44:2026-12-29",
   "JPEF:39:2026-12-29",
   "IDEQ:105:2026-09-30",
@@ -55,7 +53,9 @@
   "bench:ACWI:2121:2026-12-29"
  ],
  "fail": {
-  "FBCG": "ValueError: N-PORT 없음",
-  "NUGO": "ValueError: N-PORT 없음"
+  "PVAL": "HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22Putnam+Focused+Large+Cap+Value+ETF%22&forms=NPORT-P",
+  "FBCG": "HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22Fidelity+Blue+Chip+Growth+ETF%22&forms=NPORT-P",
+  "NUGO": "HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22Nuveen+Growth+Opportunities+ETF%22&forms=NPORT-P",
+  "ALAI": "HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22Alger+AI+Enablers+%26+Adopters+ETF%22&forms=NPORT-P"
  }
 }

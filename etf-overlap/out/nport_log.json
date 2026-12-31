@@ -1,5 +1,5 @@
 {
- "run": "2026-12-30T11:37:26+09:00",
+ "run": "2026-12-31T11:26:22+09:00",
  "days": 66,
  "etfs": {
   "CGDV": {
@@ -32,17 +32,19 @@
    "type": "ishares",
    "strategy": null,
    "saved": [],
-   "errors": [],
-   "probe": [],
-   "nport": 0
+   "errors": [
+    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22iShares+A.I.+Innovation+and+Tech+Active+ETF%22&forms=NP"
+   ],
+   "probe": []
   },
   "CGUS": {
    "type": "capital_group",
    "strategy": null,
    "saved": [],
-   "errors": [],
-   "probe": [],
-   "nport": 0
+   "errors": [
+    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22Capital+Group+Core+Equity+ETF%22&forms=NPORT-P"
+   ],
+   "probe": []
   },
   "CGGO": {
    "type": "capital_group",
@@ -64,9 +66,10 @@
    "type": "ishares",
    "strategy": null,
    "saved": [],
-   "errors": [],
-   "probe": [],
-   "nport": 0
+   "errors": [
+    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22iShares+Large+Cap+Core+Active+ETF%22&forms=NPORT-P"
+   ],
+   "probe": []
   },
   "00981A": {
    "type": "ezmoney",
@@ -129,9 +132,10 @@
    "type": "ark",
    "strategy": null,
    "saved": [],
-   "errors": [],
-   "probe": [],
-   "nport": 0
+   "errors": [
+    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22ARK+Innovation+ETF%22&forms=NPORT-P"
+   ],
+   "probe": []
   },
   "CNEQ": {
    "type": "nport",
@@ -154,12 +158,10 @@
   "QLTY": {
    "type": "gmo",
    "strategy": null,
-   "saved": [
-    "2026-10-31"
-   ],
+   "saved": [],
    "errors": [],
    "probe": [],
-   "nport": 1
+   "nport": 0
   },
   "EAGL": {
    "type": "eagle",
@@ -172,12 +174,10 @@
   "AKRE": {
    "type": "filepoint",
    "strategy": null,
-   "saved": [
-    "2026-10-31"
-   ],
+   "saved": [],
    "errors": [],
    "probe": [],
-   "nport": 1
+   "nport": 0
   },
   "TSPA": {
    "type": "trowe_pdf",
@@ -326,20 +326,19 @@
   "ARKG": {
    "type": "ark",
    "strategy": null,
-   "saved": [
-    "2026-10-31"
-   ],
+   "saved": [],
    "errors": [],
    "probe": [],
-   "nport": 1
+   "nport": 0
   },
   "CGCV": {
    "type": "capital_group",
    "strategy": null,
    "saved": [],
-   "errors": [],
-   "probe": [],
-   "nport": 0
+   "errors": [
+    "nport: HTTPError: 500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22Capital+Group+Conservative+Equity+ETF%22&forms=NPORT-P"
+   ],
+   "probe": []
   },
   "EMOP": {
    "type": "nport",
