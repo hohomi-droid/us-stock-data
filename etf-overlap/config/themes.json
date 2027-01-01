@@ -2049,5 +2049,19 @@
   "desc": "Verisk Analytics, Inc. engages in the provision of data analytics and technology solutions to the insurance industry in the United States and internationally.",
   "auto": true,
   "v": 2
+ },
+ "BPAC11.SA": {
+  "name": "BTGP BANCO  UNT     N2",
+  "theme": "증권·자본시장",
+  "desc": "Banco BTG Pactual S.A. provides financial products and services regarding commercial, investments, credit, financing, capital lease, insurance, and foreign…",
+  "auto": true,
+  "v": 2
+ },
+ "300308.SZ": {
+  "name": "ZHONGJI INNOLIGHT",
+  "theme": "통신장비·네트워크",
+  "desc": "Zhongji Innolight Co., Ltd. research and development, design, manufacturing, and sales of high-speed optical transceivers in China, United States, Singapore,…",
+  "auto": true,
+  "v": 2
  }
 }
